@@ -61,7 +61,7 @@ const experience = [
     mark: "SD",
     date: "Mar 2025 — Jun 2025",
     role: "Desarrollador de Software Móvil",
-    company: "South Dessert Studio",
+    company: "South Dessert Studio - FIELDS",
     description:
       "Desarrollo de aplicaciones con Kotlin y Jetpack Compose, integración de APIs, sincronización de datos y diseño de interfaces modernas centradas en el usuario.",
   },
@@ -260,7 +260,7 @@ export default function App() {
               <small>Empresa</small>
             </div>
             <div>
-              <p className="timeline-date">2026 — Actualidad</p>
+              <p className="timeline-date">Abr 2026 — Oct 2026</p>
               <h3>Técnico de reparación y atención al cliente</h3>
               <strong>Móvil Store</strong>
             </div>
@@ -284,7 +284,7 @@ export default function App() {
           </div>
           <div className="education-list">
             <article className="current-study">
-              <span>Actualidad — Dic 2026</span>
+              <span>2026 - Actualidad</span>
               <div>
                 <h3>Bootcamp de Diseño UX/UI</h3>
                 <p>Neoland · Madrid</p>

@@ -317,6 +317,7 @@ nav a:hover { color: var(--text); }
 
 .about-section-heading {
   gap: 70px 0;
+  row-gap: 70px;
   column-gap: 0;
 }
 
