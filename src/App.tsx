@@ -1,9 +1,12 @@
 import { FormEvent, useEffect, useState } from "react";
 import aboutDevelopment from "./assets/about-development.png";
+import jcarrionImage from "./assets/experience-jcarrion.png";
+import movilStoreImage from "./assets/experience-movil-store.png";
+import opencomImage from "./assets/experience-opencom.png";
+import southDessertImage from "./assets/experience-south-dessert.png";
 import profilePhoto from "./assets/fabian-profile.png";
 
-const linkedInUrl =
-  "https://www.linkedin.com/in/fabi%C3%A1n-dom%C3%ADnguez-ceballos-79b204257/";
+const linkedInUrl = "https://www.linkedin.com/in/fabi%C3%A1n-dom%C3%ADnguez-ceballos-79b204257/";
 
 const ArrowUpRight = ({ className = "size-5" }: { className?: string }) => (
   <svg
@@ -21,13 +24,20 @@ const ArrowUpRight = ({ className = "size-5" }: { className?: string }) => (
 const SunIcon = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
     <circle cx="12" cy="12" r="3.5" />
-    <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42" strokeLinecap="round" />
+    <path
+      d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"
+      strokeLinecap="round"
+    />
   </svg>
 );
 
 const MoonIcon = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
-    <path d="M20 15.2A8.3 8.3 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z" strokeLinecap="round" strokeLinejoin="round" />
+    <path
+      d="M20 15.2A8.3 8.3 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
   </svg>
 );
 
@@ -50,7 +60,7 @@ const education = [
 
 const experience = [
   {
-    mark: "JC",
+    image: jcarrionImage,
     date: "Dic 2025 — Feb 2026",
     role: "Desarrollador Junior Frontend",
     company: "JCarrión / Asetir",
@@ -58,7 +68,7 @@ const experience = [
       "Aplicaciones corporativas con Angular y TypeScript, autenticación, guards, interceptores, APIs REST, formularios avanzados y testing unitario con Jest.",
   },
   {
-    mark: "SD",
+    image: southDessertImage,
     date: "Mar 2025 — Jun 2025",
     role: "Desarrollador de Software Móvil",
     company: "South Dessert Studio - FIELDS",
@@ -66,12 +76,20 @@ const experience = [
       "Desarrollo de aplicaciones con Kotlin y Jetpack Compose, integración de APIs, sincronización de datos y diseño de interfaces modernas centradas en el usuario.",
   },
   {
-    mark: "OC",
+    image: opencomImage,
     date: "May 2022 — Jun 2022",
     role: "Desarrollador Web",
     company: "OpenCom · Arezzo, Italia",
     description:
       "Desarrollo y mantenimiento de webs corporativas, mejora de interfaces, optimización de contenidos y experiencia internacional en inglés.",
+  },
+  {
+    image: movilStoreImage,
+    date: "Abr 2026 — Oct 2026",
+    role: "Técnico de reparación y atención al cliente",
+    company: "Móvil Store",
+    description:
+      "Diagnóstico y reparación de dispositivos, migración de datos, software, garantías y asesoramiento técnico directo a clientes.",
   },
 ];
 
@@ -129,8 +147,12 @@ export default function App() {
               aria-label={dark ? "Activar modo claro" : "Activar modo oscuro"}
               title={dark ? "Activar modo claro" : "Activar modo oscuro"}
             >
-              <span className={!dark ? "active" : ""}><SunIcon /></span>
-              <span className={dark ? "active" : ""}><MoonIcon /></span>
+              <span className={!dark ? "active" : ""}>
+                <SunIcon />
+              </span>
+              <span className={dark ? "active" : ""}>
+                <MoonIcon />
+              </span>
             </button>
           </div>
         </div>
@@ -148,8 +170,8 @@ export default function App() {
             <span>Domínguez.</span>
           </h1>
           <p className="hero-description">
-            Diseño experiencias digitales intuitivas y visualmente atractivas desde una
-            base sólida en desarrollo frontend. Actualmente estudio UX/UI en Neoland.
+            Diseño experiencias digitales intuitivas y visualmente atractivas desde una base sólida
+            en desarrollo frontend. Actualmente estudio UX/UI en Neoland.
           </p>
           <div className="hero-actions">
             <a className="primary-button" href="#proyectos">
@@ -195,33 +217,41 @@ export default function App() {
           </div>
           <div className="about-grid">
             <figure className="about-image">
-              <img
-                src={aboutDevelopment}
-                alt="Ilustración de desarrollo de productos digitales"
-              />
+              <img src={aboutDevelopment} alt="Ilustración de desarrollo de productos digitales" />
               <figcaption>Desarrollo · Producto · Experiencia</figcaption>
             </figure>
             <div className="about-intro">
               <p>
-                Mi experiencia como desarrollador frontend me permite entender cómo se
-                construye un producto, detectar sus límites técnicos y diseñar soluciones
-                que puedan hacerse realidad.
+                Mi experiencia como desarrollador frontend me permite entender cómo se construye un
+                producto, detectar sus límites técnicos y diseñar soluciones que puedan hacerse
+                realidad.
               </p>
               <p>
-                Ahora amplío esa visión con el bootcamp de Diseño UX/UI de Neoland, Madrid.
-                Sigo aprendiendo cada día y, tras finalizarlo en diciembre de 2026, buscaré
-                una oportunidad profesional en UX/UI a partir de 2027.
+                Ahora amplío esa visión con el bootcamp de Diseño UX/UI de Neoland, Madrid. Sigo
+                aprendiendo cada día y, tras finalizarlo en diciembre de 2026, buscaré una
+                oportunidad profesional en UX/UI a partir de 2027.
               </p>
             </div>
             <div className="language-card">
               <span className="card-kicker">Idiomas</span>
-              <div><strong>Español</strong><span>Nativo</span></div>
-              <div><strong>Inglés</strong><span>C1 profesional</span></div>
-              <div><strong>Italiano</strong><span>Básico</span></div>
+              <div>
+                <strong>Español</strong>
+                <span>Nativo</span>
+              </div>
+              <div>
+                <strong>Inglés</strong>
+                <span>C1 profesional</span>
+              </div>
+              <div>
+                <strong>Italiano</strong>
+                <span>Básico</span>
+              </div>
             </div>
           </div>
           <div className="tech-cloud">
-            {tech.map((item) => <span key={item}>{item}</span>)}
+            {tech.map((item) => (
+              <span key={item}>{item}</span>
+            ))}
           </div>
         </div>
       </section>
@@ -230,20 +260,23 @@ export default function App() {
         <div className="two-column-heading">
           <div>
             <p className="section-label">02 / Experiencia</p>
-            <h2>Experiencia real,<br />evolución constante.</h2>
+            <h2>
+              Experiencia real,
+              <br />
+              evolución constante.
+            </h2>
           </div>
           <p>
-            Desarrollo web, producto móvil y soporte técnico: una visión completa de la
-            tecnología y de las personas que la utilizan.
+            Desarrollo web, producto móvil y soporte técnico: una visión completa de la tecnología y
+            de las personas que la utilizan.
           </p>
         </div>
         <div className="timeline">
           {experience.map((item, index) => (
             <article key={item.company}>
               <span className="timeline-number">0{index + 1}</span>
-              <div className="company-visual" aria-label={`Espacio visual de ${item.company}`}>
-                <span>{item.mark}</span>
-                <small>Empresa</small>
+              <div className="company-visual">
+                <img src={item.image} alt={`Imagen de ${item.company}`} />
               </div>
               <div>
                 <p className="timeline-date">{item.date}</p>
@@ -253,22 +286,6 @@ export default function App() {
               <p>{item.description}</p>
             </article>
           ))}
-          <article>
-            <span className="timeline-number">04</span>
-            <div className="company-visual" aria-label="Espacio visual de Móvil Store">
-              <span>MS</span>
-              <small>Empresa</small>
-            </div>
-            <div>
-              <p className="timeline-date">Abr 2026 — Oct 2026</p>
-              <h3>Técnico de reparación y atención al cliente</h3>
-              <strong>Móvil Store</strong>
-            </div>
-            <p>
-              Diagnóstico y reparación de dispositivos, migración de datos, software,
-              garantías y asesoramiento técnico directo a clientes.
-            </p>
-          </article>
         </div>
       </section>
 
@@ -276,10 +293,14 @@ export default function App() {
         <div className="section-shell education-grid">
           <div>
             <p className="section-label">03 / Formación</p>
-            <h2>Siempre<br />aprendiendo.</h2>
+            <h2>
+              Siempre
+              <br />
+              aprendiendo.
+            </h2>
             <p className="education-note">
-              Mi recorrido técnico evoluciona ahora hacia el diseño de experiencias. El
-              aprendizaje continuo sigue siendo una parte esencial de mi forma de trabajar.
+              Mi recorrido técnico evoluciona ahora hacia el diseño de experiencias. El aprendizaje
+              continuo sigue siendo una parte esencial de mi forma de trabajar.
             </p>
           </div>
           <div className="education-list">
@@ -308,11 +329,15 @@ export default function App() {
       <section id="proyectos" className="project-section section-shell">
         <div className="project-copy">
           <p className="section-label">04 / Proyecto destacado</p>
-          <h2>On Wheel<br />Services.</h2>
+          <h2>
+            On Wheel
+            <br />
+            Services.
+          </h2>
           <p>
-            Plataforma web para la gestión integral de servicios de vehículos con
-            autenticación, reservas, seguimiento en tiempo real y paneles específicos
-            para clientes, empleados y administradores.
+            Plataforma web para la gestión integral de servicios de vehículos con autenticación,
+            reservas, seguimiento en tiempo real y paneles específicos para clientes, empleados y
+            administradores.
           </p>
           <div className="project-tags">
             {["Angular", "TypeScript", "Firebase", "MySQL", "Docker"].map((tag) => (
@@ -330,12 +355,20 @@ export default function App() {
         </div>
         <div className="project-visual">
           <div className="browser-bar">
-            <i /><i /><i />
+            <i />
+            <i />
+            <i />
             <span>Captura de On Wheel Services</span>
           </div>
           <div className="screenshot-placeholder">
             <div className="placeholder-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                aria-hidden="true"
+              >
                 <rect x="3" y="4" width="18" height="16" rx="2" />
                 <circle cx="8.5" cy="9" r="1.5" />
                 <path d="m4 17 5-4 3.5 3 2.5-2 5 4" strokeLinecap="round" strokeLinejoin="round" />
@@ -350,7 +383,11 @@ export default function App() {
       <section id="contacto" className="contact-section">
         <div className="section-shell">
           <p className="section-label">05 / Contacto</p>
-          <h2>¿Creamos algo<br /><span>increíble?</span></h2>
+          <h2>
+            ¿Creamos algo
+            <br />
+            <span>increíble?</span>
+          </h2>
           <div className="contact-grid">
             <form onSubmit={handleSubmit}>
               <label className="form-field">
@@ -363,10 +400,17 @@ export default function App() {
               </label>
               <label className="form-field full-field">
                 <span>¿En qué puedo ayudarte?</span>
-                <textarea name="message" rows={3} placeholder="Cuéntame sobre tu proyecto..." required />
+                <textarea
+                  name="message"
+                  rows={3}
+                  placeholder="Cuéntame sobre tu proyecto..."
+                  required
+                />
               </label>
               <div className="form-submit full-field">
-                <button type="submit">Enviar mensaje <ArrowUpRight className="size-4" /></button>
+                <button type="submit">
+                  Enviar mensaje <ArrowUpRight className="size-4" />
+                </button>
                 {sent && <p role="status">Mensaje preparado. Gracias por contactar.</p>}
               </div>
             </form>
@@ -381,7 +425,11 @@ export default function App() {
               </div>
               <div>
                 <span>Localización</span>
-                <p>Almería, Andalucía<br />Disponibilidad para trasladarme</p>
+                <p>
+                  Almería, Andalucía
+                  <br />
+                  Disponibilidad para trasladarme
+                </p>
               </div>
               <a className="linkedin-link" href={linkedInUrl} target="_blank" rel="noreferrer">
                 Ver perfil en LinkedIn <ArrowUpRight className="size-4" />
