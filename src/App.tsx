@@ -168,7 +168,7 @@ export default function App() {
           </div>
           <div className="portrait-card">
             <span>Actualmente</span>
-            <strong>Estudiando Diseño UX/UI</strong>
+            <strong>Diseñador UX/UI</strong>
             <small>Neoland · Madrid</small>
           </div>
         </div>
@@ -187,9 +187,11 @@ export default function App() {
 
       <section id="sobre-mi" className="about-section">
         <div className="section-shell">
-          <div className="section-heading">
+          <div className="section-heading about-section-heading">
             <p className="section-label">01 / Sobre mí</p>
-            <h2>Del código al diseño de experiencias con propósito.</h2>
+            <h2 className="about-heading-title">
+              Del código al diseño de experiencias con propósito.
+            </h2>
           </div>
           <div className="about-grid">
             <figure className="about-image">

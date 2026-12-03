@@ -315,6 +315,15 @@ nav a:hover { color: var(--text); }
   gap: 70px;
 }
 
+.about-section-heading {
+  gap: 70px 0;
+  column-gap: 0;
+}
+
+.about-heading-title {
+  text-align: right;
+}
+
 .section-heading h2, .two-column-heading h2, .education-grid h2, .project-copy h2 {
   margin: 0;
   font-size: clamp(2.6rem, 5.5vw, 5rem);
