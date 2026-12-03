@@ -1,4 +1,5 @@
 import { FormEvent, useEffect, useState } from "react";
+import aboutDevelopment from "./assets/about-development.png";
 import profilePhoto from "./assets/fabian-profile.png";
 
 const linkedInUrl =
@@ -49,6 +50,7 @@ const education = [
 
 const experience = [
   {
+    mark: "JC",
     date: "Dic 2025 — Feb 2026",
     role: "Desarrollador Junior Frontend",
     company: "JCarrión / Asetir",
@@ -56,6 +58,7 @@ const experience = [
       "Aplicaciones corporativas con Angular y TypeScript, autenticación, guards, interceptores, APIs REST, formularios avanzados y testing unitario con Jest.",
   },
   {
+    mark: "SD",
     date: "Mar 2025 — Jun 2025",
     role: "Desarrollador de Software Móvil",
     company: "South Dessert Studio",
@@ -63,6 +66,7 @@ const experience = [
       "Desarrollo de aplicaciones con Kotlin y Jetpack Compose, integración de APIs, sincronización de datos y diseño de interfaces modernas centradas en el usuario.",
   },
   {
+    mark: "OC",
     date: "May 2022 — Jun 2022",
     role: "Desarrollador Web",
     company: "OpenCom · Arezzo, Italia",
@@ -136,16 +140,16 @@ export default function App() {
         <div className="hero-copy">
           <div className="availability">
             <i />
-            Disponible para nuevas oportunidades
+            En formación · Disponible a partir de 2027
           </div>
-          <p className="eyebrow">Junior Frontend Developer</p>
+          <p className="eyebrow">UX/UI Designer en formación</p>
           <h1>
             Fabián
             <span>Domínguez.</span>
           </h1>
           <p className="hero-description">
-            Creo experiencias digitales intuitivas y visualmente atractivas, uniendo
-            desarrollo frontend y una fuerte orientación hacia la experiencia de usuario.
+            Diseño experiencias digitales intuitivas y visualmente atractivas desde una
+            base sólida en desarrollo frontend. Actualmente estudio UX/UI en Neoland.
           </p>
           <div className="hero-actions">
             <a className="primary-button" href="#proyectos">
@@ -164,8 +168,8 @@ export default function App() {
           </div>
           <div className="portrait-card">
             <span>Actualmente</span>
-            <strong>Técnico & Developer</strong>
-            <small>Almería, Andalucía</small>
+            <strong>Estudiando Diseño UX/UI</strong>
+            <small>Neoland · Madrid</small>
           </div>
         </div>
       </section>
@@ -185,18 +189,26 @@ export default function App() {
         <div className="section-shell">
           <div className="section-heading">
             <p className="section-label">01 / Sobre mí</p>
-            <h2>Tecnología con propósito y atención al detalle.</h2>
+            <h2>Del código al diseño de experiencias con propósito.</h2>
           </div>
           <div className="about-grid">
+            <figure className="about-image">
+              <img
+                src={aboutDevelopment}
+                alt="Ilustración de desarrollo de productos digitales"
+              />
+              <figcaption>Desarrollo · Producto · Experiencia</figcaption>
+            </figure>
             <div className="about-intro">
               <p>
-                Desarrollador frontend especializado en Angular, TypeScript, JavaScript,
-                HTML y CSS. He participado en proyectos reales con aplicaciones
-                corporativas, consumo de APIs, autenticación, dashboards y testing.
+                Mi experiencia como desarrollador frontend me permite entender cómo se
+                construye un producto, detectar sus límites técnicos y diseñar soluciones
+                que puedan hacerse realidad.
               </p>
               <p>
-                Busco seguir creciendo como desarrollador, aportar valor a un equipo y
-                continuar aprendiendo nuevas tecnologías.
+                Ahora amplío esa visión con el bootcamp de Diseño UX/UI de Neoland, Madrid.
+                Sigo aprendiendo cada día y, tras finalizarlo en diciembre de 2026, buscaré
+                una oportunidad profesional en UX/UI a partir de 2027.
               </p>
             </div>
             <div className="language-card">
@@ -227,6 +239,10 @@ export default function App() {
           {experience.map((item, index) => (
             <article key={item.company}>
               <span className="timeline-number">0{index + 1}</span>
+              <div className="company-visual" aria-label={`Espacio visual de ${item.company}`}>
+                <span>{item.mark}</span>
+                <small>Empresa</small>
+              </div>
               <div>
                 <p className="timeline-date">{item.date}</p>
                 <h3>{item.role}</h3>
@@ -237,6 +253,10 @@ export default function App() {
           ))}
           <article>
             <span className="timeline-number">04</span>
+            <div className="company-visual" aria-label="Espacio visual de Móvil Store">
+              <span>MS</span>
+              <small>Empresa</small>
+            </div>
             <div>
               <p className="timeline-date">2026 — Actualidad</p>
               <h3>Técnico de reparación y atención al cliente</h3>
@@ -256,11 +276,19 @@ export default function App() {
             <p className="section-label">03 / Formación</p>
             <h2>Siempre<br />aprendiendo.</h2>
             <p className="education-note">
-              Formación técnica complementada con cursos de Angular, TypeScript, Git,
-              Kotlin, Docker y testing con Jest.
+              Mi recorrido técnico evoluciona ahora hacia el diseño de experiencias. El
+              aprendizaje continuo sigue siendo una parte esencial de mi forma de trabajar.
             </p>
           </div>
           <div className="education-list">
+            <article className="current-study">
+              <span>Actualidad — Dic 2026</span>
+              <div>
+                <h3>Bootcamp de Diseño UX/UI</h3>
+                <p>Neoland · Madrid</p>
+              </div>
+              <div className="education-dot" />
+            </article>
             {education.map(([date, title, place]) => (
               <article key={title}>
                 <span>{date}</span>
@@ -289,30 +317,30 @@ export default function App() {
               <span key={tag}>{tag}</span>
             ))}
           </div>
+          <a
+            className="github-button"
+            href="https://github.com/FabiDC05/onwheelservices"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Abrir proyecto en GitHub <ArrowUpRight className="size-4" />
+          </a>
         </div>
         <div className="project-visual">
           <div className="browser-bar">
             <i /><i /><i />
-            <span>onwheel.services</span>
+            <span>Captura de On Wheel Services</span>
           </div>
-          <div className="dashboard">
-            <aside>
-              <b>OW</b>
-              {[1, 2, 3, 4].map((item) => <span key={item} />)}
-            </aside>
-            <div className="dashboard-main">
-              <small>MI GARAJE</small>
-              <h3>Buenos días, Fabián</h3>
-              <div className="vehicle-card">
-                <div className="car-shape">↗</div>
-                <div><b>Tu vehículo está listo</b><small>Servicio completado</small></div>
-                <i />
-              </div>
-              <div className="metric-grid">
-                <div><b>03</b><span>Vehículos</span></div>
-                <div><b>08</b><span>Servicios</span></div>
-              </div>
+          <div className="screenshot-placeholder">
+            <div className="placeholder-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <circle cx="8.5" cy="9" r="1.5" />
+                <path d="m4 17 5-4 3.5 3 2.5-2 5 4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </div>
+            <strong>Tu captura de la HOME irá aquí</strong>
+            <p>Espacio preparado para añadir manualmente la imagen de On Wheel Services.</p>
           </div>
         </div>
       </section>
