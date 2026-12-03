@@ -63,7 +63,7 @@ const experience = [
     image: jcarrionImage,
     date: "Dic 2025 — Feb 2026",
     role: "Desarrollador Junior Frontend",
-    company: "JCarrión / Asetir",
+    company: "JCarrión / Asetir · Almería",
     description:
       "Aplicaciones corporativas con Angular y TypeScript, autenticación, guards, interceptores, APIs REST, formularios avanzados y testing unitario con Jest.",
   },
@@ -71,7 +71,7 @@ const experience = [
     image: southDessertImage,
     date: "Mar 2025 — Jun 2025",
     role: "Desarrollador de Software Móvil",
-    company: "South Dessert Studio - FIELDS",
+    company: "South Dessert Studio / FIELDS · Almería",
     description:
       "Desarrollo de aplicaciones con Kotlin y Jetpack Compose, integración de APIs, sincronización de datos y diseño de interfaces modernas centradas en el usuario.",
   },
