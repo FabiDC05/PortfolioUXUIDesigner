@@ -287,9 +287,9 @@ export default function App() {
           </p>
         </div>
         <div className="timeline">
-          {experience.map((item, index) => (
+          {experience.map((item) => (
             <article key={item.company}>
-              <span className="timeline-number">0{index + 1}</span>
+              <span className="timeline-number" />
               <div className="company-visual">
                 <img src={item.image} alt={`Imagen de ${item.company}`} />
               </div>
