@@ -4,6 +4,7 @@ import jcarrionImage from "./assets/experience-jcarrion.png";
 import movilStoreImage from "./assets/experience-movil-store.png";
 import opencomImage from "./assets/experience-opencom.png";
 import southDessertImage from "./assets/experience-south-dessert.png";
+import onWheelServicesHome from "./assets/on-wheel-services-home.png";
 import profilePhoto from "./assets/fabian-profile.png";
 
 const linkedInUrl = "https://www.linkedin.com/in/fabi%C3%A1n-dom%C3%ADnguez-ceballos-79b204257/";
@@ -360,23 +361,11 @@ export default function App() {
             <i />
             <span>Captura de On Wheel Services</span>
           </div>
-          <div className="screenshot-placeholder">
-            <div className="placeholder-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                aria-hidden="true"
-              >
-                <rect x="3" y="4" width="18" height="16" rx="2" />
-                <circle cx="8.5" cy="9" r="1.5" />
-                <path d="m4 17 5-4 3.5 3 2.5-2 5 4" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </div>
-            <strong>Tu captura de la HOME irá aquí</strong>
-            <p>Espacio preparado para añadir manualmente la imagen de On Wheel Services.</p>
-          </div>
+          <img
+            className="project-screenshot"
+            src={onWheelServicesHome}
+            alt="Página de inicio de On Wheel Services"
+          />
         </div>
       </section>
 
@@ -441,9 +430,18 @@ export default function App() {
 
       <footer>
         <div className="section-shell">
-          <p>© 2026 Fabián Domínguez.</p>
-          <p>Diseñado con intención · Desarrollado con detalle.</p>
-          <a href="#inicio">Volver arriba ↑</a>
+          <div className="footer-main">
+            <p>© 2026 Fabián Domínguez.</p>
+            <p>Diseñado con intención · Desarrollado con detalle.</p>
+            <a href="#inicio">Volver arriba ↑</a>
+          </div>
+          <div className="footer-legal">
+            <span>Aviso de uso</span>
+            <p>
+              Todas las imágenes están protegidas, son propiedad de sus respectivas empresas y queda
+              prohibido su uso para cualquier fin sin autorización expresa del propietario.
+            </p>
+          </div>
         </div>
       </footer>
     </main>
