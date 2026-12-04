@@ -22,6 +22,12 @@ const ArrowUpRight = ({ className = "size-5" }: { className?: string }) => (
   </svg>
 );
 
+const DownloadIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+    <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 20h14" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
 const SunIcon = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
     <circle cx="12" cy="12" r="3.5" />
@@ -138,6 +144,14 @@ export default function App() {
             <a href="#proyectos">Proyecto</a>
           </nav>
           <div className="nav-actions">
+            <a
+              className="cv-download"
+              href="/Fabian-Dominguez-CV.pdf"
+              download="Fabian-Dominguez-CV.pdf"
+            >
+              <DownloadIcon />
+              <span>Descargar mi CV</span>
+            </a>
             <a className="contact-pill" href="#contacto">
               Hablemos
             </a>

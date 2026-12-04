@@ -116,6 +116,64 @@ nav a:hover {
   gap: 12px;
 }
 
+.cv-download {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  overflow: hidden;
+  padding: 10px 17px;
+  border: 1px solid color-mix(in srgb, var(--accent-bright) 55%, transparent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #07100b;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 30%, transparent);
+  animation: cv-pulse 3s ease-in-out infinite;
+}
+
+.cv-download::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.38) 45%,
+    transparent 70%
+  );
+  transform: translateX(-130%);
+  transition: transform 600ms ease;
+}
+
+.cv-download:hover::before {
+  transform: translateX(130%);
+}
+
+.cv-download svg {
+  width: 15px;
+  height: 15px;
+}
+
+.cv-download:hover svg {
+  animation: download-drop 500ms ease;
+}
+
+@keyframes cv-pulse {
+  50% {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+}
+
+@keyframes download-drop {
+  45% {
+    transform: translateY(3px);
+  }
+}
+
 .contact-pill {
   border-radius: 999px;
   background: var(--text);
@@ -962,6 +1020,10 @@ footer .section-shell {
   }
   .marquee-track {
     animation-play-state: paused;
+  }
+  .cv-download,
+  .cv-download:hover svg {
+    animation: none;
   }
   *,
   *::before,
