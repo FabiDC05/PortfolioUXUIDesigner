@@ -227,7 +227,7 @@ export default function App() {
           <div className="section-heading about-section-heading">
             <p className="section-label">01 / Sobre mí</p>
             <h2 className="about-heading-title">
-              Del código al diseño de experiencias con propósito.
+              Del código al diseño de <span>experiencias con propósito.</span>
             </h2>
           </div>
           <div className="about-grid">
@@ -278,7 +278,7 @@ export default function App() {
             <h2>
               Experiencia real,
               <br />
-              evolución constante.
+              <span>evolución constante.</span>
             </h2>
           </div>
           <p>
@@ -311,7 +311,7 @@ export default function App() {
             <h2>
               Siempre
               <br />
-              aprendiendo.
+              <span>aprendiendo.</span>
             </h2>
             <p className="education-note">
               Mi recorrido técnico evoluciona ahora hacia el diseño de experiencias. El aprendizaje
@@ -347,7 +347,7 @@ export default function App() {
           <h2>
             On Wheel
             <br />
-            Services.
+            <span>Services.</span>
           </h2>
           <p>
             Plataforma web para la gestión integral de servicios de vehículos con autenticación,
