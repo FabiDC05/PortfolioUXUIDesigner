@@ -306,7 +306,7 @@ export default function App() {
           </div>
           <div className="education-list">
             <article className="current-study">
-              <span>2026 - Actualidad</span>
+              <span>2026 — Actualidad</span>
               <div>
                 <h3>Bootcamp de Diseño UX/UI</h3>
                 <p>Neoland · Madrid</p>
