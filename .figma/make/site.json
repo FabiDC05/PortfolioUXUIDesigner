@@ -1,1 +1,17 @@
-{}
+{
+  "title": "Portfolio Fabian Dominguez",
+  "description": "Presenta a una diseñadora UX/UI, su formación y proyectos en un portfolio elegante, con datos y formulario de contacto para facilitar nuevas oportunidades.",
+  "robots": {
+    "index": false
+  },
+  "icons": {
+    "icon": "/.figma/make/favicon.png"
+  },
+  "analytics": {
+    "googleAnalyticsId": "G-0RSK6XFE3L"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
