@@ -5,6 +5,7 @@ import movilStoreImage from "./assets/experience-movil-store.png";
 import opencomImage from "./assets/experience-opencom.png";
 import southDessertImage from "./assets/experience-south-dessert.png";
 import onWheelServicesHome from "./assets/on-wheel-services-home.png";
+import domoliaHome from "./assets/domolia-home.png";
 import profilePhoto from "./assets/fabian-profile.png";
 
 const linkedInUrl = "https://www.linkedin.com/in/fabi%C3%A1n-dom%C3%ADnguez-ceballos-79b204257/";
@@ -136,7 +137,7 @@ export default function App() {
       <header className="site-header">
         <div className="nav-shell">
           <a href="#inicio" className="logo" aria-label="Inicio">
-            FD<span>.</span>
+            <img src="public\Logo FD.png" alt="" width="40px" />
           </a>
           <nav aria-label="Navegación principal">
             <a href="#sobre-mi">Sobre mí</a>
@@ -341,9 +342,10 @@ export default function App() {
         </div>
       </section>
 
+
       <section id="proyectos" className="project-section section-shell">
         <div className="project-copy">
-          <p className="section-label">04 / Proyecto destacado</p>
+          <p className="section-label">04 / Proyectos destacados</p>
           <h2>
             On Wheel
             <br />
@@ -378,6 +380,53 @@ export default function App() {
           <img
             className="project-screenshot"
             src={onWheelServicesHome}
+            alt="Página de inicio de On Wheel Services"
+          />
+        </div>
+
+        <div className="project-copy">
+          <h2>
+            Domolia
+            <br />
+            <span>Web.</span>
+          </h2>
+          <p>
+            Plataforma web corporativa para Domolia, una empresa especializada en soluciones de seguridad y tecnología.
+            Tiene como objetivo crear una presencia digital moderna, profesional y atractiva, que permita presentar los
+            servicios de la empresa y facilitar el contacto con potenciales clientes.
+          </p>
+          <div className="project-tags">
+            {["Angular", "TypeScript", "APIs", "UI Design"].map((tag) => (
+              <span key={tag}>{tag}</span>
+            ))}
+          </div>
+          <a
+            className="github-button"
+            href="https://github.com/FabiDC05/DomoliaWeb"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Abrir proyecto en GitHub <ArrowUpRight className="size-4" />
+          </a>
+          <a
+            className="github-button"
+            href="https://www.domolia.com"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Abrir página Domolia <ArrowUpRight className="size-4" />
+          </a>
+        </div>
+        <div className="project-visual">
+          <div className="browser-bar">
+            <i />
+            <i />
+            <i />
+            <span>Captura de www.domolia.com</span>
+          </div>
+          <img
+            className="project-screenshot"
+            src={domoliaHome}
             alt="Página de inicio de On Wheel Services"
           />
         </div>
