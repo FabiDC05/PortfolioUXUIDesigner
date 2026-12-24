@@ -139,15 +139,15 @@ export default function App() {
             FD<span>.</span>
           </a>
           <nav aria-label="Navegación principal">
-            <a href="#sobre-mi">Sobre</a>
+            <a href="#sobre-mi">Sobre mí</a>
             <a href="#experiencia">Experiencia</a>
             <a href="#proyectos">Proyecto</a>
           </nav>
           <div className="nav-actions">
             <a
               className="cv-download"
-              href="/Fabian-Dominguez-CV.pdf"
-              download="Fabian-Dominguez-CV.pdf"
+              href="/CV_Fabian_Dominguez_UX_UI_Frontend_2026.pdf"
+              download="CV_Fabian_Dominguez_UX_UI_Frontend_2026.pdf"
             >
               <DownloadIcon />
               <span>Descargar mi CV</span>
