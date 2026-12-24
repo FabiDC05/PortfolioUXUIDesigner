@@ -137,7 +137,7 @@ export default function App() {
       <header className="site-header">
         <div className="nav-shell">
           <a href="#inicio" className="logo" aria-label="Inicio">
-            <img src="public\Logo FD.png" alt="" width="40px" />
+            <img src="././public/Logo FD.png" alt="" width="40px" />
           </a>
           <nav aria-label="Navegación principal">
             <a href="#sobre-mi">Sobre mí</a>
