@@ -139,7 +139,7 @@ export default function App() {
             FD<span>.</span>
           </a>
           <nav aria-label="Navegación principal">
-            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#sobre-mi">Sobre</a>
             <a href="#experiencia">Experiencia</a>
             <a href="#proyectos">Proyecto</a>
           </nav>
