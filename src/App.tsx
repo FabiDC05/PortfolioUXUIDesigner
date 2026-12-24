@@ -177,16 +177,16 @@ export default function App() {
         <div className="hero-copy">
           <div className="availability">
             <i />
-            En formación · Disponible a partir de 2027
+            Disponibilidad inmediata
           </div>
-          <p className="eyebrow">UX/UI Designer en formación</p>
+          <p className="eyebrow">UX/UI Designer Junior</p>
           <h1>
             Fabián
             <span>Domínguez.</span>
           </h1>
           <p className="hero-description">
             Diseño experiencias digitales intuitivas y visualmente atractivas desde una base sólida
-            en desarrollo frontend. Actualmente estudio UX/UI en Neoland.
+            en desarrollo frontend. He finalizado mis estudios UX/UI en Neoland.
           </p>
           <div className="hero-actions">
             <a className="primary-button" href="#proyectos">
@@ -205,8 +205,8 @@ export default function App() {
           </div>
           <div className="portrait-card">
             <span>Actualmente</span>
-            <strong>Diseñador UX/UI</strong>
-            <small>Neoland · Madrid</small>
+            <strong>Diseñador UX/UI & Frontend Dev</strong>
+            <small>Almería, España</small>
           </div>
         </div>
       </section>
@@ -320,7 +320,7 @@ export default function App() {
           </div>
           <div className="education-list">
             <article className="current-study">
-              <span>2026 — Actualidad</span>
+              <span>2026 — 2026</span>
               <div>
                 <h3>Bootcamp de Diseño UX/UI</h3>
                 <p>Neoland · Madrid</p>
